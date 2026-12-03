@@ -24,4 +24,4 @@ check out our [rentry](https://rentry.co/rakviyem) for more ponytown related inf
 
 <img width="300" height="125" alt="image" src="https://i.imgur.com/e7CzsJm.png" />
 
-<img align="right" width="250" alt="image" src="https://i.imgur.com/NnslK9f.gif" />
+<img align="right" width="250" alt="image" src="https://c.tenor.com/6I8zxjQsJYIAAAAC/tenor.gif" />
